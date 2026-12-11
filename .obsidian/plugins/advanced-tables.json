@@ -1,0 +1,34 @@
+{
+  "enabled": true,
+  "autoFormat": true,
+  "formatOnType": true,
+  "formatOnPaste": true,
+  "navigation": {
+    "tab": "nextCell",
+    "shiftTab": "prevCell",
+    "enter": "nextRow",
+    "shiftEnter": "prevRow",
+    "arrowDown": "nextRow",
+    "arrowUp": "prevRow",
+    "arrowLeft": "prevCell",
+    "arrowRight": "nextCell"
+  },
+  "edit": {
+    "deleteRow": "Ctrl+Shift+Delete",
+    "deleteColumn": "Ctrl+Alt+Delete",
+    "insertRowAbove": "Ctrl+Shift+Enter",
+    "insertRowBelow": "Ctrl+Enter",
+    "insertColumnLeft": "Ctrl+Alt+Left",
+    "insertColumnRight": "Ctrl+Alt+Right",
+    "moveRowUp": "Alt+Up",
+    "moveRowDown": "Alt+Down",
+    "moveColumnLeft": "Alt+Left",
+    "moveColumnRight": "Alt+Right"
+  },
+  "formatting": {
+    "alignLeft": "Ctrl+L",
+    "alignCenter": "Ctrl+E",
+    "alignRight": "Ctrl+R",
+    "toggleHeader": "Ctrl+H"
+  }
+}

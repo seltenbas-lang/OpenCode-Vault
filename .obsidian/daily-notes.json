@@ -1,0 +1,10 @@
+{
+  "folder": "Daily-Notes",
+  "template": "90-Meta/Templates/Daily Note.md",
+  "dateFormat": "YYYY-MM-DD",
+  "aliasFormat": "YYYY-MM-DD dddd",
+  "startOfWeek": 1,
+  "newFileLocation": "folder",
+  "confirmBeforeCreate": false,
+  "openOnStartup": true
+}

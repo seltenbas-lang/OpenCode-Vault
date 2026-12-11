@@ -1,0 +1,27 @@
+{
+  "enabled": true,
+  "inlineQuery": {
+    "enabled": true,
+    "inline": true
+  },
+  "codeBlock": {
+    "enabled": true,
+    "render": "table"
+  },
+  "api": {
+    "enabled": true
+  },
+  "indexing": {
+    "maxLength": 5000,
+    "tagIndexing": true,
+    "linkIndexing": true,
+    "propertyIndexing": true,
+    "yamlIndexing": true
+  },
+  "settings": {
+    "defaultDateFormat": "YYYY-MM-DD",
+    "defaultTimeFormat": "HH:mm",
+    "defaultDurationFormat": "HH:mm",
+    "dateParser": "luxon"
+  }
+}

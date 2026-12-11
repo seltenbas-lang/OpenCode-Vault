@@ -1,0 +1,74 @@
+/* Custom Color Scheme for Status & Priority */
+
+.status-active { color: #22c55e; font-weight: 600; }
+.status-on-hold { color: #f59e0b; font-weight: 600; }
+.status-completed { color: #3b82f6; font-weight: 600; }
+.status-cancelled { color: #ef4444; font-weight: 600; }
+.status-archived { color: #6b7280; font-weight: 600; }
+
+.priority-high { color: #ef4444; font-weight: 700; }
+.priority-medium { color: #f59e0b; font-weight: 600; }
+.priority-low { color: #22c55e; font-weight: 500; }
+
+/* Task status colors */
+.task-todo { color: #6b7280; }
+.task-in-progress { color: #3b82f6; }
+.task-done { color: #22c55e; text-decoration: line-through; }
+.task-cancelled { color: #ef4444; text-decoration: line-through; }
+
+/* Due date colors */
+.due-overdue { color: #ef4444; font-weight: 700; }
+.due-today { color: #f59e0b; font-weight: 600; }
+.due-soon { color: #8b5cf6; }
+.due-future { color: #6b7280; }
+
+/* Kanban card priorities */
+.kanban-plugin__card.priority-high {
+  border-left: 4px solid #ef4444;
+}
+.kanban-plugin__card.priority-medium {
+  border-left: 4px solid #f59e0b;
+}
+.kanban-plugin__card.priority-low {
+  border-left: 4px solid #22c55e;
+}
+
+/* Folder colors in explorer */
+.nav-folder-title[data-path^="10-Projects"] {
+  color: #8b5cf6;
+}
+.nav-folder-title[data-path^="20-Areas"] {
+  color: #22c55e;
+}
+.nav-folder-title[data-path^="30-Resources"],
+.nav-folder-title[data-path^="References"] {
+  color: #3b82f6;
+}
+.nav-folder-title[data-path^="Daily-Notes"] {
+  color: #06b6d4;
+}
+.nav-folder-title[data-path^="Meetings"] {
+  color: #ec4899;
+}
+.nav-folder-title[data-path^="People"] {
+  color: #f97316;
+}
+.nav-folder-title[data-path^="90-Meta"] {
+  color: #f59e0b;
+}
+.nav-folder-title[data-path^="40-Archive"] {
+  color: #6b7280;
+}
+.nav-folder-title[data-path^="00-Inbox"] {
+  color: #ef4444;
+}
+
+/* Graph view group colors */
+.graph-view.color-group-Projects { color: #8b5cf6; }
+.graph-view.color-group-Areas { color: #22c55e; }
+.graph-view.color-group-"Daily Notes" { color: #06b6d4; }
+.graph-view.color-group-Meetings { color: #ec4899; }
+.graph-view.color-group-People { color: #f97316; }
+.graph-view.color-group-Resources { color: #3b82f6; }
+.graph-view.color-group-Meta { color: #f59e0b; }
+.graph-view.color-group-Archive { color: #6b7280; }

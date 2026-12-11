@@ -1,0 +1,34 @@
+{
+  "enabled": true,
+  "settings": {
+    "minimal-settings": {
+      "accentColor": "#8b5cf6",
+      "fontFamily": "'JetBrains Mono', 'Fira Code', monospace",
+      "fontSize": 16,
+      "lineHeight": 1.6,
+      "readableLineLength": true,
+      "maxLineWidth": 800
+    },
+    "dataview-tweaks": {
+      "tableFontSize": 14,
+      "tableLineHeight": 1.5,
+      "tableBorderColor": "var(--background-modifier-border)"
+    },
+    "tasks": {
+      "taskFontSize": 14,
+      "taskLineHeight": 1.6,
+      "showPriorityColors": true,
+      "showDueDateColors": true
+    },
+    "kanban": {
+      "cardBorderRadius": 8,
+      "cardShadow": "0 2px 8px rgba(0,0,0,0.15)",
+      "columnHeaderFontSize": 14,
+      "columnHeaderFontWeight": 600
+    },
+    "excalidraw": {
+      "theme": "dark",
+      "fontFamily": "'JetBrains Mono', 'Fira Code', monospace"
+    }
+  }
+}

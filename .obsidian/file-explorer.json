@@ -1,0 +1,11 @@
+{
+  "enabled": true,
+  "sortOrder": "alphabetical",
+  "autoReveal": true,
+  "showFolderIcons": true,
+  "showFileIcons": true,
+  "collapseAll": false,
+  "detectDefaultNewFileLocation": true,
+  "defaultNewFileLocation": "00-Inbox",
+  "trashFolder": ".trash"
+}

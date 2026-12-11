@@ -1,0 +1,24 @@
+{
+  "enabled": true,
+  "folder": "90-Meta/Attachments/Excalidraw",
+  "template": "90-Meta/Templates/Excalidraw.md",
+  "autoexport": {
+    "enabled": true,
+    "format": "png",
+    "transparent": false,
+    "padding": 10
+  },
+  "theme": "dark",
+  "language": "en",
+  "fontFamily": "JetBrains Mono",
+  "exportSettings": {
+    "includeTheme": true,
+    "embedFonts": false,
+    "exportPadding": 10
+  },
+  "shortcuts": {
+    "toggleTheme": "Ctrl+Shift+T",
+    "exportPNG": "Ctrl+E",
+    "exportSVG": "Ctrl+Shift+E"
+  }
+}

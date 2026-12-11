@@ -1,0 +1,23 @@
+{
+  "enabled": true,
+  "template_folder": "90-Meta/Templates",
+  "syntax": "eta",
+  "trigger_on_file_creation": true,
+  "trigger_on_new_note": true,
+  "new_note_location": "folder",
+  "new_note_folder": "00-Inbox",
+  "new_note_name_format": "YYYY-MM-DD HH-mm",
+  "folder_templates": {
+    "Daily-Notes": "Daily Note.md",
+    "Meetings": "Meeting Note.md",
+    "People": "Person Note.md",
+    "10-Projects": "Project Note.md",
+    "20-Areas": "Area Note.md"
+  },
+  "template_file_naming": "date-title",
+  "date_format": "YYYY-MM-DD",
+  "time_format": "HH:mm",
+  "system_commands": true,
+  "user_scripts": "90-Meta/Scripts",
+  "plugin_folder": "90-Meta/Scripts/templater"
+}

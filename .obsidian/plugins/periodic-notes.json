@@ -1,0 +1,47 @@
+{
+  "enabled": true,
+  "daily": {
+    "enabled": true,
+    "folder": "Daily-Notes",
+    "format": "YYYY-MM-DD",
+    "template": "90-Meta/Templates/Daily Note.md",
+    "dateFormat": "YYYY-MM-DD",
+    "aliasFormat": "YYYY-MM-DD dddd",
+    "startOfWeek": 1
+  },
+  "weekly": {
+    "enabled": true,
+    "folder": "Daily-Notes",
+    "format": "GGGG-[W]WW",
+    "template": "90-Meta/Templates/Weekly Note.md",
+    "dateFormat": "YYYY-[W]WW",
+    "aliasFormat": "Week WW, YYYY",
+    "startOfWeek": 1,
+    "dayOfWeek": 1
+  },
+  "monthly": {
+    "enabled": true,
+    "folder": "Daily-Notes",
+    "format": "YYYY-MM",
+    "template": "90-Meta/Templates/Monthly Note.md",
+    "dateFormat": "YYYY-MM",
+    "aliasFormat": "MMMM YYYY",
+    "startOfMonth": 1
+  },
+  "quarterly": {
+    "enabled": true,
+    "folder": "Daily-Notes",
+    "format": "YYYY-[Q]Q",
+    "template": "",
+    "dateFormat": "YYYY-[Q]Q",
+    "aliasFormat": "QQQ YYYY"
+  },
+  "yearly": {
+    "enabled": true,
+    "folder": "Daily-Notes",
+    "format": "YYYY",
+    "template": "",
+    "dateFormat": "YYYY",
+    "aliasFormat": "YYYY"
+  }
+}

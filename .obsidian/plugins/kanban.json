@@ -1,0 +1,22 @@
+{
+  "enabled": true,
+  "defaultBoardPath": "10-Projects",
+  "newCardPosition": "bottom",
+  "showCardTags": true,
+  "showCardChecklist": true,
+  "showCardDueDate": true,
+  "showCardPriority": true,
+  "cardTagColors": {
+    "high": "#ef4444",
+    "medium": "#f59e0b",
+    "low": "#22c55e",
+    "blocked": "#6b7280"
+  },
+  "listTemplates": {
+    "Backlog": [],
+    "To Do": [],
+    "In Progress": [],
+    "Review": [],
+    "Done": []
+  }
+}

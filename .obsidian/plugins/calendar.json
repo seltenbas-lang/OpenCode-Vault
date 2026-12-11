@@ -1,0 +1,15 @@
+{
+  "enabled": true,
+  "firstDayOfWeek": 1,
+  "showWeekNumbers": true,
+  "showRelativeDates": true,
+  "noteFolder": "Daily-Notes",
+  "noteFormat": "YYYY-MM-DD",
+  "openOnClick": true,
+  "newNoteOnClick": true,
+  "useTemplate": true,
+  "templatePath": "90-Meta/Templates/Daily Note.md",
+  "calendarTheme": "obsidian",
+  "showCalendarInRibbon": true,
+  "showCalendarInSidebar": false
+}

@@ -1,0 +1,210 @@
+/* Dataview Table Styling */
+.dataview-table-container {
+  overflow-x: auto;
+  margin: 1rem 0;
+}
+
+.dataview-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.dataview-table th {
+  background: var(--bg-tertiary);
+  color: var(--text-normal);
+  font-weight: 600;
+  text-align: left;
+  padding: 0.75rem 1rem;
+  border-bottom: 2px solid var(--border-color);
+  white-space: nowrap;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+.dataview-table td {
+  padding: 0.625rem 1rem;
+  border-bottom: 1px solid var(--border-color);
+  color: var(--text-normal);
+}
+
+.dataview-table tr:hover td {
+  background: var(--bg-tertiary);
+}
+
+.dataview-table tr:nth-child(even) td {
+  background: rgba(139, 92, 246, 0.05);
+}
+
+.dataview-table tr:nth-child(even):hover td {
+  background: var(--bg-tertiary);
+}
+
+/* Dataview List View */
+.dataview-list-container {
+  margin: 1rem 0;
+}
+
+.dataview-list-item {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--border-color);
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.dataview-list-item:last-child {
+  border-bottom: none;
+}
+
+.dataview-list-item:hover {
+  background: var(--bg-tertiary);
+  border-radius: var(--radius-s);
+  padding-left: 0.75rem;
+  margin-left: -0.75rem;
+}
+
+/* Dataview Task View */
+.dataview-task-container {
+  margin: 1rem 0;
+}
+
+.dataview-task-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 0.5rem;
+  border-radius: var(--radius-s);
+  transition: background 0.15s ease;
+}
+
+.dataview-task-item:hover {
+  background: var(--bg-tertiary);
+}
+
+.dataview-task-checkbox {
+  margin-top: 0.25rem;
+  flex-shrink: 0;
+}
+
+.dataview-task-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.dataview-task-meta {
+  display: flex;
+  gap: 1rem;
+  margin-top: 0.25rem;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.dataview-task-meta span {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+/* Dataview Calendar */
+.dataview-calendar-container {
+  margin: 1rem 0;
+}
+
+.dataview-calendar {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 2px;
+}
+
+.dataview-calendar-day {
+  aspect-ratio: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 0.25rem;
+  background: var(--bg-secondary);
+  border-radius: var(--radius-s);
+  transition: all 0.15s ease;
+  cursor: pointer;
+}
+
+.dataview-calendar-day:hover {
+  background: var(--bg-tertiary);
+  transform: scale(1.02);
+}
+
+.dataview-calendar-day.today {
+  background: var(--accent);
+  color: var(--accent-text);
+}
+
+.dataview-calendar-day.has-events {
+  background: rgba(139, 92, 246, 0.2);
+}
+
+.dataview-calendar-day-header {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  padding: 0.5rem 0;
+  text-align: center;
+}
+
+.dataview-calendar-day-number {
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.dataview-calendar-event-count {
+  font-size: 0.625rem;
+  color: var(--text-faint);
+  margin-top: 0.125rem;
+}
+
+/* Dataview Inline Queries */
+.dataview-inline-query {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.125rem 0.5rem;
+  background: var(--bg-tertiary);
+  border-radius: var(--radius-s);
+  font-size: 0.875rem;
+}
+
+.dataview-inline-query.error {
+  background: rgba(239, 68, 68, 0.2);
+  color: #ef4444;
+}
+
+/* Progress Bars in Dataview */
+.dataview-progress-bar {
+  height: 6px;
+  background: var(--bg-tertiary);
+  border-radius: 3px;
+  overflow: hidden;
+  position: relative;
+}
+
+.dataview-progress-fill {
+  height: 100%;
+  background: var(--accent);
+  border-radius: 3px;
+  transition: width 0.3s ease;
+}
+
+.dataview-progress-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 0.625rem;
+  font-weight: 600;
+  color: var(--accent-text);
+  text-shadow: 0 0 2px rgba(0,0,0,0.5);
+  white-space: nowrap;
+}

@@ -1,0 +1,40 @@
+# Obsidian system files
+.obsidian/workspace*
+.obsidian/cache*
+.obsidian/plugins/obsidian-git/*
+!.obsidian/plugins/obsidian-git.json
+
+# Trash
+.trash/
+
+# OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Node modules (if any scripts use them)
+node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Excalidraw exports (optional - uncomment to ignore)
+# *.excalidraw.png
+# *.excalidraw.svg
+
+# Canvas files (optional - uncomment to ignore)
+# *.canvas

@@ -1,0 +1,76 @@
+{
+  "enabled": true,
+  "scale": 1.2,
+  "center": true,
+  "layout": "force",
+  "colors": {
+    "00-Inbox": "#ef4444",
+    "10-Projects": "#8b5cf6",
+    "20-Areas": "#22c55e",
+    "30-Resources": "#3b82f6",
+    "40-Archive": "#6b7280",
+    "90-Meta": "#f59e0b",
+    "Daily-Notes": "#06b6d4",
+    "Meetings": "#ec4899",
+    "People": "#f97316",
+    "References": "#84cc16"
+  },
+  "groups": {
+    "Projects": {
+      "query": "path:10-Projects",
+      "color": "#8b5cf6"
+    },
+    "Areas": {
+      "query": "path:20-Areas",
+      "color": "#22c55e"
+    },
+    "Daily Notes": {
+      "query": "path:Daily-Notes",
+      "color": "#06b6d4"
+    },
+    "Meetings": {
+      "query": "path:Meetings",
+      "color": "#ec4899"
+    },
+    "People": {
+      "query": "path:People",
+      "color": "#f97316"
+    },
+    "Resources": {
+      "query": "path:30-Resources OR path:References",
+      "color": "#3b82f6"
+    },
+    "Meta": {
+      "query": "path:90-Meta",
+      "color": "#f59e0b"
+    },
+    "Archive": {
+      "query": "path:40-Archive",
+      "color": "#6b7280"
+    }
+  },
+  "filters": {
+    "tags": [],
+    "attachments": false,
+    "folders": [],
+    "searchQuery": "",
+    "resolvedLinks": true,
+    "unresolvedLinks": false,
+    "existingFilesOnly": true,
+    "tagColors": {}
+  },
+  "display": {
+    "showTags": false,
+    "showAttachments": false,
+    "showFolders": true,
+    "showFiles": true,
+    "arrowSize": 1,
+    "linkDistance": 50,
+    "charge": -300,
+    "gravity": 0.1,
+    "collision": true,
+    "fontSize": 12,
+    "lineWidth": 1,
+    "opacity": 0.8
+  }
+}

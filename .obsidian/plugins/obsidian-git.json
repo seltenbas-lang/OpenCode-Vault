@@ -1,0 +1,28 @@
+{
+  "enabled": true,
+  "autoCommitInterval": 30,
+  "autoPullInterval": 60,
+  "autoPushInterval": 60,
+  "commitMessage": "Obsidian vault update {{date:YYYY-MM-DD HH:mm}}",
+  "branch": "main",
+  "remote": "origin",
+  "disablePush": false,
+  "disablePopups": false,
+  "disableAutoCommit": false,
+  "disableAutoPull": false,
+  "disableAutoPush": false,
+  "submodule": false,
+  "gitPath": "git",
+  "customMessage": false,
+  "commitOnSave": true,
+  "pullOnOpen": true,
+  "pushOnClose": true,
+  "vaultPath": "",
+  "ignorePatterns": [
+    ".obsidian/workspace*",
+    ".obsidian/cache*",
+    ".trash/",
+    "*.tmp",
+    "*.bak"
+  ]
+}

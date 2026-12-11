@@ -1,0 +1,81 @@
+{
+  "enabled": true,
+  "choices": [
+    {
+      "name": "Daily Note",
+      "type": "template",
+      "templatePath": "90-Meta/Templates/Daily Note.md",
+      "folderPath": "Daily-Notes",
+      "fileNameFormat": "{{DATE:YYYY-MM-DD}}",
+      "openAfterCreate": true
+    },
+    {
+      "name": "Weekly Note",
+      "type": "template",
+      "templatePath": "90-Meta/Templates/Weekly Note.md",
+      "folderPath": "Daily-Notes",
+      "fileNameFormat": "Weekly Review {{DATE:GGGG-[W]WW}}",
+      "openAfterCreate": true
+    },
+    {
+      "name": "Monthly Note",
+      "type": "template",
+      "templatePath": "90-Meta/Templates/Monthly Note.md",
+      "folderPath": "Daily-Notes",
+      "fileNameFormat": "Monthly Review {{DATE:YYYY-MM}}",
+      "openAfterCreate": true
+    },
+    {
+      "name": "Project",
+      "type": "template",
+      "templatePath": "90-Meta/Templates/Project Note.md",
+      "folderPath": "10-Projects",
+      "fileNameFormat": "{{VALUE:Project Name}}",
+      "openAfterCreate": true,
+      "prompt": "Project Name"
+    },
+    {
+      "name": "Meeting",
+      "type": "template",
+      "templatePath": "90-Meta/Templates/Meeting Note.md",
+      "folderPath": "Meetings",
+      "fileNameFormat": "{{DATE:YYYY-MM-DD}} - {{VALUE:Meeting Title}}",
+      "openAfterCreate": true,
+      "prompt": "Meeting Title"
+    },
+    {
+      "name": "Person",
+      "type": "template",
+      "templatePath": "90-Meta/Templates/Person Note.md",
+      "folderPath": "People",
+      "fileNameFormat": "{{VALUE:Person Name}}",
+      "openAfterCreate": true,
+      "prompt": "Person Name"
+    },
+    {
+      "name": "Area",
+      "type": "template",
+      "templatePath": "90-Meta/Templates/Area Note.md",
+      "folderPath": "20-Areas",
+      "fileNameFormat": "{{VALUE:Area Name}}",
+      "openAfterCreate": true,
+      "prompt": "Area Name"
+    },
+    {
+      "name": "Capture",
+      "type": "capture",
+      "folderPath": "00-Inbox",
+      "fileNameFormat": "{{DATE:YYYY-MM-DD HH-mm}} - {{VALUE:Capture Title}}",
+      "templatePath": "",
+      "prompt": "Capture Title",
+      "append": false,
+      "openAfterCreate": true
+    }
+  ],
+  "settings": {
+    "syntaxHighlighting": true,
+    "inlineVariables": true,
+    "dateFormat": "YYYY-MM-DD",
+    "timeFormat": "HH:mm"
+  }
+}

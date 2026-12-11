@@ -1,0 +1,53 @@
+{
+  "enabled": true,
+  "views": {
+    "file-explorer": {
+      "enabled": true,
+      "properties": ["status", "priority", "area", "tags", "dueDate", "progress"]
+    },
+    "search": {
+      "enabled": true,
+      "properties": ["status", "priority", "area", "tags", "dueDate"]
+    },
+    "graph": {
+      "enabled": false
+    }
+  },
+  "properties": {
+    "status": {
+      "type": "select",
+      "options": ["active", "on-hold", "completed", "cancelled", "archived"],
+      "default": "active"
+    },
+    "priority": {
+      "type": "select",
+      "options": ["high", "medium", "low"],
+      "default": "medium"
+    },
+    "area": {
+      "type": "link",
+      "folder": "20-Areas"
+    },
+    "tags": {
+      "type": "multiselect",
+      "source": "tags"
+    },
+    "dueDate": {
+      "type": "date",
+      "format": "YYYY-MM-DD"
+    },
+    "startDate": {
+      "type": "date",
+      "format": "YYYY-MM-DD"
+    },
+    "progress": {
+      "type": "number",
+      "min": 0,
+      "max": 100,
+      "step": 10
+    },
+    "projectName": {
+      "type": "text"
+    }
+  }
+}

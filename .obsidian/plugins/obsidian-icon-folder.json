@@ -1,0 +1,33 @@
+{
+  "enabled": true,
+  "icons": {
+    "00-Inbox": "inbox",
+    "10-Projects": "folder-kanban",
+    "20-Areas": "folder-heart",
+    "30-Resources": "folder-library",
+    "40-Archive": "folder-archive",
+    "90-Meta": "folder-gear",
+    "90-Meta/Templates": "file-text",
+    "90-Meta/Scripts": "terminal",
+    "90-Meta/Attachments": "paperclip",
+    "90-Meta/Canvas": "layout",
+    "Daily-Notes": "calendar",
+    "Meetings": "users",
+    "People": "user",
+    "References": "book-open"
+  },
+  "defaultIcon": "folder",
+  "colorize": true,
+  "colors": {
+    "00-Inbox": "#ef4444",
+    "10-Projects": "#8b5cf6",
+    "20-Areas": "#22c55e",
+    "30-Resources": "#3b82f6",
+    "40-Archive": "#6b7280",
+    "90-Meta": "#f59e0b",
+    "Daily-Notes": "#06b6d4",
+    "Meetings": "#ec4899",
+    "People": "#f97316",
+    "References": "#84cc16"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "enabled": true,
+  "sources": {
+    "tags": true,
+    "links": true,
+    "frontmatter": true,
+    "files": true,
+    "headings": true,
+    "aliases": true,
+    "properties": true
+  },
+  "behavior": {
+    "triggerChar": ["#", "[[", "::", "@"],
+    "minLength": 1,
+    "maxSuggestions": 10,
+    "caseSensitive": false,
+    "fuzzyMatch": true,
+    "sortBy": "frequency"
+  },
+  "ui": {
+    "showIcon": true,
+    "showDescription": true,
+    "showSource": false,
+    "inline": true,
+    "position": "cursor"
+  },
+  "filters": {
+    "excludePatterns": ["^\\.", "^_", "node_modules", ".git"],
+    "includePatterns": ["*.md", "*.canvas"]
+  }
+}

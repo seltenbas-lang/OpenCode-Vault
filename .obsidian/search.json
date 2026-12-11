@@ -1,0 +1,12 @@
+{
+  "enabled": true,
+  "showMoreContext": true,
+  "collapseResults": false,
+  "useRegex": false,
+  "matchCase": false,
+  "explainSearch": false,
+  "searchInFolder": "",
+  "includeAttachments": false,
+  "showLineNumbers": false,
+  "contextLines": 2
+}

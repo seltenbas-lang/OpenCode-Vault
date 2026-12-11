@@ -1,0 +1,53 @@
+{
+  "enabled": true,
+  "colors": {
+    "accent": "#8b5cf6",
+    "accentHover": "#a855f7",
+    "accentText": "#ffffff",
+    "backgroundPrimary": "#0f0f11",
+    "backgroundSecondary": "#18181b",
+    "backgroundTertiary": "#27272a",
+    "textNormal": "#fafafa",
+    "textMuted": "#a1a1aa",
+    "textFaint": "#71717a",
+    "borderColor": "#3f3f46",
+    "interactiveNormal": "#8b5cf6",
+    "interactiveHover": "#a855f7",
+    "interactiveActive": "#9333ea",
+    "interactiveMuted": "#52525b"
+  },
+  "fonts": {
+    "interface": "'JetBrains Mono', 'Fira Code', monospace",
+    "text": "'JetBrains Mono', 'Fira Code', monospace",
+    "monospace": "'JetBrains Mono', 'Fira Code', monospace",
+    "size": 16,
+    "lineHeight": 1.6
+  },
+  "layout": {
+    "readableLineLength": true,
+    "maxLineWidth": 800,
+    "sidebarWidth": 280,
+    "tabHeight": 36,
+    "tabWidth": 200,
+    "showFileIcons": true,
+    "showFolderIcons": true,
+    "iconStyle": "lucide",
+    "compactMode": false
+  },
+  "editor": {
+    "showLineNumbers": false,
+    "showIndentGuides": true,
+    "indentGuideWidth": 1,
+    "focusMode": false,
+    "typewriterMode": false,
+    "cursorWidth": 2,
+    "cursorBlink": true
+  },
+  "statusBar": {
+    "enabled": true,
+    "showWordCount": true,
+    "showCharCount": true,
+    "showReadingTime": true,
+    "showLineCount": true
+  }
+}

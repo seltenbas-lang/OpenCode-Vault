@@ -1,0 +1,8 @@
+{
+  "enabled": true,
+  "homepage": "90-Meta/Home.md",
+  "openOnStartup": true,
+  "openInNewTab": false,
+  "replaceNewTab": true,
+  "showInRibbon": true
+}

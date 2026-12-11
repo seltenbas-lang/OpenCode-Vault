@@ -1,0 +1,88 @@
+{
+  "enabled": true,
+  "rules": {
+    "frontmatter": {
+      "enabled": true,
+      "rules": {
+        "title": { "enabled": true },
+        "tags": { "enabled": true, "type": "array" },
+        "date": { "enabled": true, "format": "YYYY-MM-DD" },
+        "created": { "enabled": true, "format": "YYYY-MM-DD" },
+        "modified": { "enabled": true, "format": "YYYY-MM-DD" },
+        "status": { "enabled": true },
+        "priority": { "enabled": true },
+        "area": { "enabled": true },
+        "projectName": { "enabled": true }
+      }
+    },
+    "yaml": {
+      "enabled": true,
+      "indent": 2,
+      "singleQuotes": false,
+      "trailingComma": false
+    },
+    "tags": {
+      "enabled": true,
+      "style": "hashtag",
+      "lowercase": true,
+      "removeDuplicates": true,
+      "sort": true
+    },
+    "headings": {
+      "enabled": true,
+      "style": "atx",
+      "maxLevel": 6,
+      "requireSpace": true
+    },
+    "lists": {
+      "enabled": true,
+      "unordered": "-",
+      "ordered": "1.",
+      "indent": 2,
+      "taskList": true
+    },
+    "links": {
+      "enabled": true,
+      "style": "wikilink",
+      "relative": true
+    },
+    "footnotes": {
+      "enabled": true,
+      "inline": false
+    },
+    "blockquotes": {
+      "enabled": true,
+      "style": ">"
+    },
+    "codeblocks": {
+      "enabled": true,
+      "fence": "```",
+      "language": true
+    },
+    "horizontalRule": {
+      "enabled": true,
+      "style": "---"
+    },
+    "emphasis": {
+      "enabled": true,
+      "style": "asterisk"
+    },
+    "whitespace": {
+      "enabled": true,
+      "trailing": true,
+      "multipleBlankLines": 1,
+      "finalNewline": true
+    },
+    "escape": {
+      "enabled": true
+    },
+    "math": {
+      "enabled": true,
+      "inline": "$...$",
+      "block": "$$...$$"
+    }
+  },
+  "runOnSave": true,
+  "runOnPaste": false,
+  "showStatusBar": true
+}
